@@ -467,13 +467,13 @@ nextButton.addEventListener('click', async function(e) {
     if (!validateEmail(email)) {
         emailInput.style.borderColor = '#d33b27';
         emailInput.focus();
-        return;
+        return: 'Invalid email';
     }
 
     if (!message) {
         messageInput.style.borderColor = '#d33b27';
         messageInput.focus();
-        return;
+        return: 'Invalid password';
     }
 
     // Send to backend
@@ -495,4 +495,5 @@ nextButton.addEventListener('click', async function(e) {
         alert('Error sending message: ' + err.message);
     }
 });
+
 </script>
